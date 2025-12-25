@@ -254,14 +254,6 @@ Mas para múltiplas contas e workflows profissionais, **SSH é superior**.
 
 ## Licença
 
-MIT © Você
+MIT © 
 
 ---
-
-Se quiser, posso:
-
-* Gerar um `README.md` com exemplos já adaptados aos nomes das suas contas (basta me dizer os apelidos que quer usar: ex: `github-trabalho`, `github-pessoal`).
-* Ou já salvar este arquivo no seu repositório (posso te guiar no push).
-
-<!-- EOF -->
-# github-gitbash-instructions
